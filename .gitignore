@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
+npm-debug.log*
+*.backup
+*.original.tsx
+vite.config.ts.backup
