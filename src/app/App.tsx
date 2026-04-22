@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, ReactNode, CSSProperties } from "react";
+import { Analytics } from '@vercel/analytics/react';
 import imgHero from "figma:asset/6a5eaee009e11d92d7e4d7e0971f400a988de871.png";
 import imgFunctionalEating from "figma:asset/e8676a09ef9a05acce430217a898a5f8cecd2848.png";
 import imgHowItWorks from "figma:asset/054b5142265a1d785c3169bad950c7f47f30c302.png";
@@ -473,6 +474,7 @@ export default function App() {
       <FinalCta onJoin={openForm} />
 
       {formOpen && <WaitlistForm onClose={() => setFormOpen(false)} />}
+      <Analytics />
     </div>
   );
 }
